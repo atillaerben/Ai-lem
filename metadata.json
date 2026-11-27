@@ -1,0 +1,6 @@
+{
+  "name": "Ai-LEM",
+  "description": "Aile bireylerinin ortak boş zamanlarını hesaplayan, yapay zekâ destekli etkinlikler öneren, duygu defteri ve haftalık gelişim raporu sunan aile iletişim asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
